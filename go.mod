@@ -9,7 +9,7 @@ require (
 	github.com/prometheus/client_golang v1.24.1
 	github.com/rabbitmq/amqp091-go v1.9.0
 	github.com/redis/go-redis/v9 v9.17.3
-	github.com/shopspring/decimal v1.3.1
+	github.com/shopspring/decimal v1.6.0
 	github.com/yalue/onnxruntime_go v1.6.0
 	google.golang.org/grpc v1.60.1
 	gopkg.in/yaml.v3 v3.0.1
